@@ -2,7 +2,9 @@
 
 **AI & Software Engineer** | Third-year Digital Science and Technology student, Kasetsart University Sriracha Campus
 
-I build AI systems and the backends that run them, mainly with Python and Rust.
+I build AI that solves real-world problems, from helping fish farmers cut feed costs to catching defects on the factory floor. I work across the whole system, from training models in Python to building backends in Rust.
+
+I work with discipline, keep going when things get hard, and never stop learning something new.
 
 <p><a href="https://www.linkedin.com/in/tharatap-tape-7b3b03377"><img src="assets/icons/linkedin.svg" width="40" alt="LinkedIn profile"></a></p>
 
