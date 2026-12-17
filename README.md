@@ -108,10 +108,11 @@ A prototype app that makes running more social, with a location mini-game, coin 
 <details>
 <summary>Outreach and campus activities</summary>
 
-<p><img src="assets/more/open-house.jpg" width="32%" alt="Faculty open house"> <img src="assets/more/liebherr-roadshow.jpg" width="32%" alt="Liebherr Roadshow group photo"></p>
+<p><img src="assets/more/open-house.jpg" width="32%" alt="Faculty open house"> <img src="assets/more/liebherr-roadshow.jpg" width="32%" alt="Liebherr Roadshow group photo"> <img src="assets/more/tcas-open-house.jpg" width="32%" alt="Kasetsart University Sriracha booth at the TCAS Round 1 open house"></p>
 
 - **Faculty of Science Open House**, August 2025
 - **Liebherr Roadshow at Sriracha**, 2025
+- **TCAS Round 1 Open House, BITEC Bang Na, Bangkok**: introduced high school students to the Digital Science and Technology and Computer Science programs
 
 </details>
 
