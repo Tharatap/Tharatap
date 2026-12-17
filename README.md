@@ -10,34 +10,19 @@ I build AI systems and the backends that run them, mainly with Python and Rust.
 
 **AI and machine learning**
 
-<img src="assets/icons/python.svg" width="84" alt="Python">
-<img src="assets/icons/yolo.svg" width="84" alt="YOLOv8">
-<img src="assets/icons/roboflow.svg" width="84" alt="Roboflow">
-<img src="assets/icons/gemini.svg" width="84" alt="Gemini API">
-<img src="assets/icons/scikitlearn.svg" width="84" alt="scikit-learn">
+<p><img src="assets/icons/python.svg" width="72" alt="Python"> <img src="assets/icons/yolo.svg" width="72" alt="YOLOv8"> <img src="assets/icons/roboflow.svg" width="72" alt="Roboflow"> <img src="assets/icons/gemini.svg" width="72" alt="Gemini API"> <img src="assets/icons/scikitlearn.svg" width="72" alt="scikit-learn"></p>
 
 **Backend and databases**
 
-<img src="assets/icons/rust.svg" width="84" alt="Rust">
-<img src="assets/icons/tokio.svg" width="84" alt="Tokio">
-<img src="assets/icons/fastapi.svg" width="84" alt="FastAPI">
-<img src="assets/icons/postgresql.svg" width="84" alt="PostgreSQL">
-<img src="assets/icons/mysql.svg" width="84" alt="MySQL">
-<img src="assets/icons/sqlserver.svg" width="84" alt="SQL Server">
+<p><img src="assets/icons/rust.svg" width="72" alt="Rust"> <img src="assets/icons/tokio.svg" width="72" alt="Tokio"> <img src="assets/icons/fastapi.svg" width="72" alt="FastAPI"> <img src="assets/icons/postgresql.svg" width="72" alt="PostgreSQL"> <img src="assets/icons/mysql.svg" width="72" alt="MySQL"> <img src="assets/icons/sqlserver.svg" width="72" alt="SQL Server"></p>
 
 **Frontend**
 
-<img src="assets/icons/javascript.svg" width="84" alt="JavaScript">
-<img src="assets/icons/react.svg" width="84" alt="React">
-<img src="assets/icons/react-native.svg" width="84" alt="React Native">
-<img src="assets/icons/nextjs.svg" width="84" alt="Next.js">
+<p><img src="assets/icons/javascript.svg" width="72" alt="JavaScript"> <img src="assets/icons/react.svg" width="72" alt="React"> <img src="assets/icons/react-native.svg" width="72" alt="React Native"> <img src="assets/icons/nextjs.svg" width="72" alt="Next.js"></p>
 
 **Cloud and tools**
 
-<img src="assets/icons/docker.svg" width="84" alt="Docker">
-<img src="assets/icons/azure.svg" width="84" alt="Azure">
-<img src="assets/icons/git.svg" width="84" alt="Git">
-<img src="assets/icons/github.svg" width="84" alt="GitHub">
+<p><img src="assets/icons/docker.svg" width="72" alt="Docker"> <img src="assets/icons/azure.svg" width="72" alt="Azure"> <img src="assets/icons/git.svg" width="72" alt="Git"> <img src="assets/icons/github.svg" width="72" alt="GitHub"></p>
 
 Also: Axum, IBM Cloud, Power BI, retrieval-augmented generation (RAG)
 
